@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shakeeb 👋
 
-<!--
-**shakeeb6299-del/shakeeb6299-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year B.Tech CSE Student  
+💻 Aspiring Software Developer  
+🚀 Exploring Web Development & Problem Solving
 
-Here are some ideas to get you started:
+## 🛠 Skills
+- Java  
+- Python  
+- HTML, CSS  
+- Basic JavaScript  
+- Data Structures (Learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+- 🔹 Student / Mini Projects (Farm Connect And Bridging / Expense Tracker)
+- 🔹 Web-based practice projects
+
+## 🌱 Currently Learning
+- Data Structures & Algorithms  
+- Backend Development  
+- Git & GitHub best practices
+
+## 📫 Connect with me
+- LinkedIn: https://linkedin.com/in/shakeeb-amil
