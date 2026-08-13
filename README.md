@@ -1,6 +1,6 @@
 # Hi, I'm Shakeeb 👋
 
-🎓 2nd Year B.Tech CSE Student  
+🎓 3rd Year B.Tech CSE Student  
 💻 Aspiring Software Developer  
 🚀 Exploring Web Development & Problem Solving
 
